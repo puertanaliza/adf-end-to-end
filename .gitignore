@@ -1,0 +1,19 @@
+# VS Code
+.vscode/
+
+# Python / Notebooks
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.ipynb_checkpoints
+.env
+.venv/
+*.log
+
+# Sistema
+.DS_Store
+Thumbs.db
+
+# Power BI (decide si versionas los .pbix; por ahora, sí)
+# *.pbix
