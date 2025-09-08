@@ -1,21 +1,7 @@
-CustomerID,Name,Email,Country,SignupDate,Age
-1, Alice ,alice@example.com,USA,2023-01-15,25
-2,Bob,bob@example.com,Canada,2023/02/20,
-3,Charlie,charlie@example.com,UK,15-03-2023,30
-4,Diana,diana@example.com,Germany,2023.04.10,thirty-five
-5,Eve,eve@example.com,France,2023-05-05,40
-6,Frank,frank@example.com,Spain,2023-06-01,45
-7, Grace,grace@example.com,Italy,2023-07-12,50
-8,Henry,henry@example.com,Mexico,2023-08-08,55
-9,Ivy,ivy@example.com,Brazil,2023-09-09,60
-10, Jack ,jack@example.com,Argentina,2023-10-10,sixty-five
-11,Karen,karen@example.com,Chile,2023-11-11,70
-12,Leo,leo@example.com,Peru,2023-12-12,75
-13,Mona,mona@example.com,Colombia,2023-01-01,80
-14,Nina,nina@example.com,India,2023-02-02,85
-15,Oscar,oscar@example.com,China,2023-03-03,
-16,Paul,paul@example.com,Japan,2023-04-04,90
-17,Quincy,quincy@example.com,South Korea,2023-05-05,95
-18,Rachel,rachel@example.com,Australia,2023-06-06,100
-19,Steve,steve@example.com,New Zealand,2023-07-07,one hundred
-20,Trudy,trudy@example.com,South Africa,2023-08-08,105
+customer_id,first_name,last_name,email,signup_date,country
+1, Ana  ,García, ana.garcia@example.com ,2024-01-12 , ES
+2,Pedro,,pedro@mail,2024/02/30,ES
+3,Lucía,Lopez, LUCIA.LOPEZ@EXAMPLE.COM ,2023-11-05, es
+3,Lucía,Lopez, lucia.lopez@example.com ,2023-11-05, ES
+4, Miguel ,Perez,,2022-05-10,PT
+,Laura,Ruiz, laura.ruiz@example.com ,2023-01-01,ES
